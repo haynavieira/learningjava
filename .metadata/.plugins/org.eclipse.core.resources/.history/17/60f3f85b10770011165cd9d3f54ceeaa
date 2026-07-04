@@ -1,0 +1,3 @@
+void main() {
+	IO.prinln("Ola mundo");
+}
